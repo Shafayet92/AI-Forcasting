@@ -1,0 +1,7 @@
+{
+  "name": "AI Inventory Forecaster",
+  "description": "An intelligent inventory management system that uses AI to analyze uploaded documents (images, text), forecast trends, and estimate item arrival times with real-time data from Google Search and Maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
